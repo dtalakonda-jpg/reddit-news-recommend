@@ -6,3 +6,5 @@ scikit-learn
 wordcloud
 nltk
 scipy
+streamlit
+
